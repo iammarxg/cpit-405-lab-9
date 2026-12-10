@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  background: #fefefc;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  gap: 28px;
+  margin: 16px 16px 0;
+  padding: 12px 14px;
+  background: #323234;
+}
+
+.navbar a {
+  color: #d3dcef;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+main {
+  flex: 1;
+  padding: 0 24px 40px;
+}
+
+.search {
+  display: flex;
+  margin: 16px 0 24px;
+}
+
+.search input {
+  flex: 1;
+  max-width: 1340px;
+  padding: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  border: 1px solid #aaa5a1;
+}
+
+.search button {
+  padding: 8px 16px;
+  font-family: inherit;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #fff;
+  background: #008284;
+  border: none;
+  cursor: pointer;
+}
+
+.recipes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  max-width: 1720px;
+  margin: 0 auto;
+}
+
+.card {
+  width: 256px;
+  padding-bottom: 16px;
+  background: #fefefc;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  display: block;
+  width: 240px;
+  height: 170px;
+  margin: 0 auto;
+  object-fit: cover;
+}
+
+.card a {
+  display: block;
+  padding: 16px 16px 0;
+  font-weight: bold;
+  font-size: 18px;
+  color: #0303ec;
+}
+
+.recipe {
+  padding-top: 8px;
+}
+
+.recipe h2 {
+  font-size: 28px;
+}
+
+.recipe img {
+  width: 480px;
+  max-width: 100%;
+}
+
+.recipe p,
+.recipe li {
+  font-size: 13px;
+}
+
+.recipe a {
+  color: #0303ec;
+}
+
+.error {
+  color: red;
+}
+
+footer {
+  padding: 32px;
+  text-align: center;
+  font-size: 13px;
+  background: #f2f2f4;
+}
