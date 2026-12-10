@@ -1,3 +1,2 @@
-// Spoonacular API key: https://spoonacular.com/food-api/console (Profile)
-export const API_KEY = "PASTE_YOUR_API_KEY_HERE";
-export const API_URL = "https://api.spoonacular.com/recipes";
+// TheMealDB API (free, no API key needed): https://www.themealdb.com/api.php
+export const API_URL = "https://www.themealdb.com/api/json/v1/1";

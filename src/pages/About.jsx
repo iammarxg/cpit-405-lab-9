@@ -5,7 +5,7 @@ export default function About() {
       <p>
         This React application lets you search for recipes and view their
         details, including ingredients, instructions, and images, using the
-        Spoonacular API.
+        TheMealDB API.
       </p>
     </div>
   );
